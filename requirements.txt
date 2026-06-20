@@ -1,6 +1,7 @@
 # AI Training Assistant — Dependencies
-# Generated from working environment (uv pip freeze)
-# Install with: uv pip install -r requirements.txt
+# Install with: pip install -r requirements.txt
+# CPU-only torch index keeps the install under Streamlit Cloud's size limit
+--extra-index-url https://download.pytorch.org/whl/cpu
 
 # Core LLM & orchestration
 langchain==1.3.1
